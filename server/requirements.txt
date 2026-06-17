@@ -1,0 +1,19 @@
+# Core FastAPI dependencies
+fastapi==0.128.0
+uvicorn==0.40.0
+python-dotenv==1.2.1
+python-multipart==0.0.21
+
+# Authentication and database
+supabase==2.10.0
+email-validator==2.1.1
+
+# Image processing
+Pillow==12.0.0
+
+# AI enhancement
+google-generativeai
+
+# Core Python dependencies (usually included)
+pydantic==2.12.5
+typing-extensions==4.15.0
